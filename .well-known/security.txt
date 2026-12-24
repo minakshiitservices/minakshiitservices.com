@@ -1,0 +1,4 @@
+Contact: mailto:info@minakshiitservices.com
+Preferred-Languages: en
+Canonical: https://minakshiitservices.com/.well-known/security.txt
+Policy: https://minakshiitservices.com/
