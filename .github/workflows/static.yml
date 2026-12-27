@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff7a00">
+<meta name="description" content="Minakshi IT Services - Computer Repair, Networking, CCTV, Barcode and HHT Support, IT Hardware Supply and AMC Services in Vijayawada.">
+<title>Minakshi IT Services | Smart Solutions for a Better Tomorrow</title>
+<style>
+:root{
+  --orange:#f47700;
+  --orange-dark:#df5900;
+  --parrot:#8bd400;
+  --parrot-dark:#5d9e00;
+  --ink:#17233b;
+  --muted:#5c6675;
+  --cream:#fffaf1;
+  --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;color:var(--ink);
+  background:linear-gradient(180deg,#fff 0%,#fffaf1 55%,#f7ffe9 100%);
+  overflow-x:hidden;line-height:1.6
+}
+a{color:inherit}
+.top-strip{
+  background:var(--ink);color:#fff;padding:9px 5%;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:13px
+}
+.top-strip a{text-decoration:none;color:#d8ff9c}
+header{
+  background:rgba(255,255,255,.96);position:sticky;top:0;z-index:20;
+  box-shadow:0 5px 22px rgba(23,35,59,.08);backdrop-filter:blur(12px)
+}
+.nav-wrap{
+  max-width:1200px;margin:auto;padding:13px 24px;display:flex;
+  align-items:center;justify-content:space-between;gap:24px
+}
+.brand{font-weight:900;letter-spacing:.5px;font-size:22px;line-height:1.1;text-decoration:none}
+.brand span{display:block;color:var(--orange);font-size:13px;letter-spacing:2px;margin-top:5px}
+nav{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700;font-size:14px;transition:.2s}
+nav a:hover{color:var(--orange)}
+.nav-cta,.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:0;border-radius:999px;padding:12px 22px;font-weight:800;
+  text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s
+}
+.nav-cta,.btn-primary{background:linear-gradient(110deg,var(--orange),#ff9b21);color:#fff;box-shadow:0 8px 20px #f4770033}
+.btn-green{background:var(--parrot);color:#183000;box-shadow:0 8px 20px #8bd40038}
+.btn:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 12px 25px #17233b20}
+.menu-toggle{display:none;background:var(--cream);border:1px solid #f2d6b7;border-radius:10px;padding:9px 12px;font-size:22px}
+.hero{max-width:1200px;margin:28px auto 0;padding:0 22px}
+.banner{
+  display:block;width:100%;height:auto;max-height:430px;object-fit:cover;
+  border-radius:24px;box-shadow:0 18px 45px rgba(23,35,59,.16)
+}
+.hero-copy{text-align:center;padding:42px 18px 55px}
+.eyebrow{
+  display:inline-block;background:#efffd7;color:#477900;border:1px solid #d5f2a5;
+  border-radius:999px;padding:7px 15px;font-size:12px;font-weight:900;
+  letter-spacing:1.5px;text-transform:uppercase
+}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.12;margin:17px 0;color:var(--ink)}
+h1 span{color:var(--orange)}
+.hero-copy p{max-width:760px;margin:0 auto;color:var(--muted);font-size:17px}
+.hero-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:25px}
+.section{padding:66px 22px}
+.section-inner{max-width:1160px;margin:auto}
+.section-heading{text-align:center;margin-bottom:38px}
+.section-heading .kicker{color:var(--parrot-dark);font-weight:900;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+.section-heading h2{font-size:clamp(28px,4vw,38px);margin:7px 0;color:var(--ink)}
+.section-heading p{color:var(--muted);max-width:650px;margin:auto}
+.about-panel{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;
+  background:#fff;border:1px solid #f5e3cd;border-radius:24px;padding:38px;
+  box-shadow:0 12px 35px rgba(23,35,59,.06)
+}
+.about-panel h2{font-size:32px;line-height:1.2;margin:10px 0 16px}
+.about-panel h2 span{color:var(--orange)}
+.about-panel p{color:var(--muted)}
+.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.feature{display:flex;gap:10px;align-items:center;font-weight:700;font-size:14px}
+.tick{width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#efffd7;color:#4f8500;flex:none}
+.about-art{
+  min-height:245px;border-radius:20px;padding:28px;display:grid;place-items:center;text-align:center;
+  background:radial-gradient(circle at 80% 20%,#fff 0 7%,transparent 8%),
+             linear-gradient(135deg,#fff0dc,#f4ffd9)
+}
+.about-art strong{font-size:clamp(30px,4vw,46px);line-height:1.05;color:var(--orange)}
+.about-art span{display:block;color:var(--parrot-dark);font-weight:900;letter-spacing:2px;margin-top:12px}
+.services-section{background:linear-gradient(180deg,#fff8ed,#f8ffe9)}
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:19px}
+.service-card{
+  background:#fff;border:1px solid #f1e4d4;border-radius:18px;padding:26px 22px;
+  box-shadow:0 8px 24px rgba(23,35,59,.05);transition:.25s;position:relative;overflow:hidden
+}
+.service-card:before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:linear-gradient(90deg,var(--orange),var(--parrot))}
+.service-card:hover{transform:translateY(-7px);box-shadow:0 16px 32px rgba(23,35,59,.11)}
+.service-icon{
+  width:58px;height:58px;border-radius:17px;display:grid;place-items:center;
+  background:#fff1df;font-size:29px;margin-bottom:18px
+}
+.service-card:nth-child(even) .service-icon{background:#f1ffd9}
+.service-card h3{font-size:18px;margin-bottom:9px}
+.service-card p{color:var(--muted);font-size:14px;line-height:1.7}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why-item{padding:24px;border-radius:16px;background:#fff;border:1px solid #e9efdc}
+.why-item b{display:block;color:var(--parrot-dark);font-size:18px;margin-bottom:5px}
+.why-item p{font-size:14px;color:var(--muted)}
+.contact-section{background:var(--ink);color:#fff}
+.contact-section .section-heading h2{color:#fff}
+.contact-section .section-heading p{color:#d4d9e2}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact-card{padding:28px;border-radius:18px;background:#ffffff0d;border:1px solid #ffffff20}
+.contact-card h3{font-size:20px;margin-bottom:14px;color:#b9f26a}
+.contact-line{margin:12px 0;color:#edf1f7}
+.contact-line a{color:#fff;text-decoration:none}
+.contact-line a:hover{color:#b9f26a}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+footer{background:#101827;color:#c3cad5;text-align:center;padding:20px;font-size:13px}
+footer strong{color:#ff9a27}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .about-panel{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+  .top-strip{justify-content:center;text-align:center}
+  .nav-wrap{padding:12px 17px;flex-wrap:wrap}
+  .menu-toggle{display:block}
+  nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0}
+  nav.open{display:flex}
+  nav a{padding:12px 4px;border-top:1px solid #f1eadf}
+  .nav-cta{display:none}
+  .hero{margin-top:16px;padding:0 12px}
+  .banner{border-radius:14px}
+  .hero-copy{padding:32px 10px 42px}
+  .hero-copy p{font-size:15px}
+  .section{padding:48px 15px}
+  .about-panel{padding:24px}
+  .feature-list{grid-template-columns:1fr}
+  .services-grid,.why-grid,.contact-grid{grid-template-columns:1fr}
+  .service-card{padding:23px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="top-strip">
+  <span>📍 Governorpet, Vijayawada</span>
+  <span>Call us: <a href="tel:+918074372951">+91 80743 72951</a> &nbsp; | &nbsp; <a href="mailto:info@minakshiitservices.com">info@minakshiitservices.com</a></span>
+</div>
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="#home">MINAKSHI <span>IT SERVICES</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navigation">
+      <a href="#home">HOME</a><a href="#about">ABOUT US</a><a href="#services">SERVICES</a><a href="#contact">CONTACT</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/918074372951" target="_blank" rel="noopener noreferrer">Get in Touch ↗</a>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <img class="banner" src="minakshi-banner.webp" alt="Minakshi IT Services - Smart Solutions for a Better Tomorrow">
+    <div class="hero-copy">
+      <span class="eyebrow">Technology • Security • IT Solutions</span>
+      <h1>Smart <span>IT Solutions</span><br>for Every Business</h1>
+      <p>Your trusted partner for IT infrastructure, computer hardware, networking, CCTV security, barcode devices and professional technical support.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#services">Explore Our Services →</a>
+        <a class="btn btn-green" href="https://wa.me/918074372951" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="about">
+    <div class="section-inner about-panel">
+      <div>
+        <span class="eyebrow">Who We Are</span>
+        <h2>Reliable technology.<br><span>Personal support.</span></h2>
+        <p>Minakshi IT Services provides reliable and professional IT solutions for homes, offices and businesses. We focus on quality service, technical expertise, customer satisfaction and affordable IT support.</p>
+        <div class="feature-list">
+          <div class="feature"><span class="tick">✓</span> Professional technical support</div>
+          <div class="feature"><span class="tick">✓</span> Complete IT solutions</div>
+          <div class="feature"><span class="tick">✓</span> Quality products and service</div>
+          <div class="feature"><span class="tick">✓</span> Customer-focused approach</div>
+        </div>
+      </div>
+      <div class="about-art">
+        <div><strong>SMART<br>IT SUPPORT</strong><span>FOR A BETTER TOMORROW</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services-section reveal" id="services">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="kicker">What We Do</span>
+        <h2>Our Services</h2>
+        <p>Complete IT solutions under one roof — dependable support for your technology needs.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card"><div class="service-icon">💻</div><h3>Desktop & Laptop</h3><p>Computer repair, hardware upgrades, software installation and maintenance.</p></article>
+        <article class="service-card"><div class="service-icon">🌐</div><h3>Network Setup</h3><p>LAN, Wi-Fi, router installation, networking and troubleshooting.</p></article>
+        <article class="service-card"><div class="service-icon">📹</div><h3>CCTV Installation</h3><p>Complete CCTV security camera installation and surveillance solutions.</p></article>
+        <article class="service-card"><div class="service-icon">🖨️</div><h3>Cartridge Refilling</h3><p>Affordable printer cartridge refilling, printer servicing and maintenance.</p></article>
+        <article class="service-card"><div class="service-icon">💾</div><h3>Data Recovery</h3><p>Data recovery solutions for hard disks, SSDs, pen drives and storage devices.</p></article>
+        <article class="service-card"><div class="service-icon">🛠️</div><h3>AMC Support</h3><p>Annual maintenance contracts, business IT support and technical services.</p></article>
+        <article class="service-card"><div class="service-icon">📱</div><h3>Barcode & HHT</h3><p>Barcode scanners, mobile computers, HHT repair and hardware support.</p></article>
+        <article class="service-card"><div class="service-icon">🔌</div><h3>IT Hardware Supply</h3><p>Computer peripherals, networking products, accessories and IT equipment supply.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="section-inner">
+      <div class="section-heading"><span class="kicker">The Minakshi Advantage</span><h2>Why Choose Us?</h2><p>Practical solutions and responsive support to help keep your systems running.</p></div>
+      <div class="why-grid">
+        <div class="why-item"><b>End-to-End Solutions</b><p>From computer maintenance to networking and security systems.</p></div>
+        <div class="why-item"><b>Technical Expertise</b><p>Support for business IT equipment, barcode devices and HHT units.</p></div>
+        <div class="why-item"><b>Service You Can Trust</b><p>A focus on dependable service, clear communication and customer satisfaction.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section reveal" id="contact">
+    <div class="section-inner">
+      <div class="section-heading"><span class="kicker">Let's Connect</span><h2>Contact Minakshi IT Services</h2><p>Have an IT requirement? Get in touch with our team.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Contact Details</h3>
+          <p class="contact-line">📞 <a href="tel:+918074372951">+91 80743 72951</a></p>
+          <p class="contact-line">✉️ <a href="mailto:info@minakshiitservices.com">info@minakshiitservices.com</a></p>
+          <p class="contact-line">📍 #27-19-7, Durgaiah Street,<br>Governorpet, Vijayawada - 520002</p>
+          <div class="contact-actions">
+            <a class="btn btn-green" href="https://wa.me/918074372951" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
+            <a class="btn btn-primary" href="tel:+918074372951">Call Now</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>Smart Solutions for a Better Tomorrow</h3>
+          <p class="contact-line">Desktop & Laptop Services</p>
+          <p class="contact-line">Network Setup & CCTV Installation</p>
+          <p class="contact-line">AMC & Technical Support</p>
+          <p class="contact-line">Barcode, HHT & IT Hardware Supply</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 <strong>Minakshi IT Services</strong>. All Rights Reserved.</footer>
+<script>
+const menuButton=document.querySelector('.menu-toggle');
+const navigation=document.querySelector('#navigation');
+menuButton.addEventListener('click',()=>{
+  const isOpen=navigation.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded',String(isOpen));
+  menuButton.textContent=isOpen?'✕':'☰';
+});
+navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+  navigation.classList.remove('open');
+  menuButton.setAttribute('aria-expanded','false');
+  menuButton.textContent='☰';
+}));
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
