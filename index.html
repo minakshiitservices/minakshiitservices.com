@@ -123,8 +123,8 @@ h1 span{color:var(--orange)}
 .contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 footer{background:#101827;color:#c3cad5;text-align:center;padding:20px;font-size:13px}
 footer strong{color:#ff9a27}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
-.reveal.visible{opacity:1;transform:none}
+.reveal{opacity:1 !important; transform: none !important; visibility: visible !important;}
+.reveal{opacity:1 !important; transform: none !important; visibility: visible !important;}
 @media(max-width:900px){
   .services-grid{grid-template-columns:repeat(2,1fr)}
   .about-panel{grid-template-columns:1fr}
